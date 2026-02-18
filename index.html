@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+    <h1>🌤 Weather Dashboard</h1>
+
+    <div class="search-box">
+        <select id="citySelect">
+            <option value="">Select City</option>
+            <option>Mumbai</option>
+            <option>Delhi</option>
+            <option>Hyderabad</option>
+            <option>Bangalore</option>
+            <option>Chennai</option>
+            <option>Kolkata</option>
+            <option>London</option>
+            <option>New York</option>
+            <option>Tokyo</option>
+        </select>
+
+        <input type="text" id="cityInput" placeholder="Or enter city name">
+
+        <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div class="weather-info">
+        <h2 id="city">City: --</h2>
+        <p id="temperature">Temperature: --</p>
+        <p id="wind">Wind Speed: --</p>
+        <p id="time">Time: --</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
